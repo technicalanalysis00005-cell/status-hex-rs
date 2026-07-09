@@ -1,0 +1,10 @@
+[package]
+name = "status-hex"
+version = "0.1.0"
+edition = "2021"
+description = "Fast CLI to look up HTTP status codes, headers, and MIME types"
+license = "MIT"
+
+[[bin]]
+name = "status-hex"
+path = "src/main.rs"
